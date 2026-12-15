@@ -1,3 +1,25 @@
+/*
+===============================================================================
+Procédure stockée : Chargement de la couche Bronze (Source -> Bronze)
+===============================================================================
+Objectif du script :
+    Cette procédure stockée charge dans le schéma 'bronze' les données
+    de fichiers CSV externes.
+    Elle effectue les actions suivantes :
+    - Vide les tables bronze (TRUNCATE) avant le chargement.
+    - Charge les données des fichiers CSV dans les tables bronze
+      avec la commande `BULK INSERT`.
+
+Paramètres :
+    Aucun.
+    Cette procédure stockée ne prend aucun paramètre et ne renvoie aucune valeur.
+
+Exemple d'utilisation :
+    EXEC bronze.load_bronze;
+===============================================================================
+*/
+
+
 
 CREATE OR ALTER PROCEDURE bronze.load_bronze AS
 BEGIN 
